@@ -1,0 +1,424 @@
+[Script Info]
+Title: English (US)
+Original Script: rakuteninc  [http://www.crunchyroll.com/user/rakuteninc]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: italicstop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: flashback italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: flashbacktop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,8,0020,0020,0018,0
+Style: flashbackitalicstop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: overlap,Trebuchet MS,24,&H007FD3F2,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: overlaptop,Trebuchet MS,24,&H007FD3F2,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: overlap italics,Trebuchet MS,24,&H007FD3F2,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Narration,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000050,&H00000050,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: sign_generic,Arial,20,&H00000000,&H000000FF,&H00FFFFFF,&H00000000,0,0,0,0,100,100,0,0,1,2,0,2,0010,0010,0010,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:01:30.49,0:01:34.99,sign_generic,text,0000,0000,0000,,{\fnGeorgia\b1\blur2\an7\bord1.5\3c&HEFEEEA&\fade(500,500)\pos(279.196,285.644)}Are Declarations of Love Genuine?
+Dialogue: 0,0:01:32.99,0:01:35.99,sign_generic,text (orange bg),0000,0000,0000,,{\3c&H5270EF&\c&HEFF2EF&\frx50\fry356\frz159.4\pos(326,177)}Snooze
+Dialogue: 0,0:01:32.99,0:01:35.99,sign_generic,text (black bg),0000,0000,0000,,{\3c&H5270EF&\c&HEFF2EF&\pos(361,125)\frx58\fry4\bord0\frz156.8}Alarm
+Dialogue: 0,0:01:48.78,0:01:50.14,Default,Rika,0000,0000,0000,,Morning...
+Dialogue: 0,0:01:55.58,0:01:57.44,flashback,Takuya,0000,0000,0000,,Please be my girlfriend.
+Dialogue: 0,0:01:59.39,0:02:03.27,italics,Rika,0000,0000,0000,,I'm sober now, and it's as vivid as ever.
+Dialogue: 0,0:02:04.74,0:02:06.42,italics,Rika,0000,0000,0000,,I've got to go to work.
+Dialogue: 0,0:02:08.23,0:02:09.23,sign_generic,text,0000,0000,0000,,{\bord0\fs25\b1\c&H37245B&\pos(491,75)}Ache
+Dialogue: 0,0:02:09.69,0:02:10.73,sign_generic,text,0000,0000,0000,,{\bord0\an8\b1\fs25\c&H4B31A0&}Ache
+Dialogue: 0,0:02:11.28,0:02:11.94,sign_generic,text,0000,0000,0000,,{\b1\bord0\fnComic Sans MS\fade(200,200)\pos(328,70)\c&H4B46AC&}Ache
+Dialogue: 0,0:02:12.12,0:02:13.22,Default,Rika,0000,0000,0000,,Ow!
+Dialogue: 0,0:02:12.28,0:02:12.95,sign_generic,text,0000,0000,0000,,{\bord0\fnComic Sans MS\fade(200,200)\c&H30A2B3&\frz2.054\pos(421,143)}Ache
+Dialogue: 0,0:02:13.22,0:02:14.24,Default,Rika,0000,0000,0000,,Ow, ow!
+Dialogue: 0,0:02:13.28,0:02:13.95,sign_generic,text,0000,0000,0000,,{\b1\bord0\fnComic Sans MS\fade(200,200)\c&H4B46AC&\pos(312,31)}Ache
+Dialogue: 0,0:02:14.24,0:02:16.12,sign_generic,text,0000,0000,0000,,{\an9\b1\fs25\bord0\fade(200,1)\c&H1AAAD2&}Ache
+Dialogue: 0,0:02:15.24,0:02:16.12,sign_generic,text,0000,0000,0000,,{\an7\b1\fs25\bord0\fade(200,1)\c&H4D30A5&}Ache
+Dialogue: 0,0:02:16.41,0:02:17.20,sign_generic,text,0000,0000,0000,,{\b1\bord0\fnComic Sans MS\fade(200,200)\c&H4B46AC&\pos(215,160)}Ache
+Dialogue: 0,0:02:16.55,0:02:17.33,Default,Rika,0000,0000,0000,,Ow, ow!
+Dialogue: 0,0:02:17.53,0:02:18.49,sign_generic,text,0000,0000,0000,,{\bord0\fnComic Sans MS\fade(200,200)\c&H30A2B3&\pos(372,164)\frz357.7}Ache
+Dialogue: 0,0:02:18.65,0:02:20.62,sign_generic,text,0000,0000,0000,,{\an9\b1\fs25\bord0\fade(200,1)\c&H1AAAD2&\pos(622,185)}Ache
+Dialogue: 0,0:02:19.70,0:02:20.62,sign_generic,text,0000,0000,0000,,{\an9\b1\fs25\bord0\fade(200,1)\c&H48349E&\pos(80,182)}Ache
+Dialogue: 0,0:02:21.03,0:02:22.06,Default,Rika,0000,0000,0000,,Ow, ow...
+Dialogue: 0,0:02:21.04,0:02:21.83,sign_generic,text,0000,0000,0000,,{\frz16.09\bord0\fnComic Sans MS\fade(200,200)\c&H534493&\pos(416,114)}Ache
+Dialogue: 0,0:02:22.54,0:02:23.33,sign_generic,text,0000,0000,0000,,{\frz16.09\bord0\fnComic Sans MS\fade(200,200)\c&H30A2B3&\pos(198,120)}Ache
+Dialogue: 0,0:02:22.60,0:02:23.87,Default,Rika,0000,0000,0000,,Ow, ow, ow...
+Dialogue: 0,0:02:24.44,0:02:27.86,italics,Rika,0000,0000,0000,,What's going on? I'm sore all over.
+Dialogue: 0,0:02:28.96,0:02:29.94,Default,Rika,0000,0000,0000,,Ow.
+Dialogue: 0,0:02:29.04,0:02:29.59,sign_generic,text,0000,0000,0000,,{\pos(360,242)\bord0\fnComic Sans MS\fade(200,200)\c&H7A5FA9&\b1}Ow
+Dialogue: 0,0:02:32.10,0:02:33.20,italics,Rika,0000,0000,0000,,Ow, ow.
+Dialogue: 0,0:02:32.17,0:02:33.26,sign_generic,text,0000,0000,0000,,{\fnComic Sans MS\bord0\pos(260,170)\frz11.09\c&H836DB4&\fade(200,300)\b1}Ow, ow
+Dialogue: 0,0:02:35.15,0:02:36.64,Default,Rika,0000,0000,0000,,Ow, ow, ow!
+Dialogue: 0,0:02:37.05,0:02:40.76,italics,Rika,0000,0000,0000,,Is this from all that tension yesterday?
+Dialogue: 0,0:02:41.92,0:02:47.12,italics,Rika,0000,0000,0000,,I'm the woman whose muscles ache \Nwhen she gets asked out.
+Dialogue: 0,0:02:47.40,0:02:50.36,sign_generic,text (top),0000,0000,0000,,{\b12\bord0\fs9\b1\pos(306,81)\c&HD99545&}\hJTC Tourist\N JTC Travel
+Dialogue: 0,0:02:47.82,0:02:50.36,italics,Rika,0000,0000,0000,,It's pathetic enough to make you cry.
+Dialogue: 0,0:02:53.20,0:02:55.80,italics,Rika,0000,0000,0000,,I wonder what Ohara-kun thought.
+Dialogue: 0,0:02:58.10,0:03:00.80,italics,Rika,0000,0000,0000,,Looks like he's off today.
+Dialogue: 0,0:03:00.80,0:03:02.41,italics,Rika,0000,0000,0000,,What a relief.
+Dialogue: 0,0:03:02.87,0:03:05.45,Default,Nonoyama,0000,0000,0000,,Good morning, Komiya-san.
+Dialogue: 0,0:03:05.45,0:03:07.89,Default,Komiya,0000,0000,0000,,Good morning. Sure is hot.
+Dialogue: 0,0:03:09.20,0:03:10.34,Default,Nonoyama,0000,0000,0000,,Whoa, look.
+Dialogue: 0,0:03:12.99,0:03:14.05,Default,Komiya,0000,0000,0000,,Shinshi-san?!
+Dialogue: 0,0:03:14.05,0:03:16.27,Default,Isojima,0000,0000,0000,,H-He dyed his hair blond?!
+Dialogue: 0,0:03:16.27,0:03:19.09,Default,Komiya,0000,0000,0000,,What possessed him to do that?
+Dialogue: 0,0:03:21.19,0:03:23.10,italics,Rika,0000,0000,0000,,I can't let things stay like this.
+Dialogue: 0,0:03:23.10,0:03:25.22,sign_generic,text (top),0000,0000,0000,,{\bord0\c&HFDFFFD&\frz5.94\frx6\fry4\move(292,255,292,-5)}Ohara-kun
+Dialogue: 0,0:03:26.10,0:03:28.60,sign_generic,text,0000,0000,0000,,{\pos(327,307)\bord0\c&HFFFFFF&}Voice call
+Dialogue: 0,0:03:48.59,0:03:52.63,italics,Takuya,0000,0000,0000,,I keep asking myself why I went and did that.
+Dialogue: 0,0:03:54.09,0:03:57.38,italics,Takuya,0000,0000,0000,,I want to do yesterday over again.
+Dialogue: 0,0:03:57.90,0:04:00.34,italics,Takuya,0000,0000,0000,,I bet I could reload if this was a game.
+Dialogue: 0,0:04:05.54,0:04:07.92,Default,Takuya,0000,0000,0000,,S-Stop that, Kama.
+Dialogue: 0,0:04:09.78,0:04:14.56,Default,Takuya,0000,0000,0000,,It must be because I haven't\Nspent enough time around women.
+Dialogue: 0,0:04:14.56,0:04:16.62,Default,Takuya,0000,0000,0000,,I lost my mind.
+Dialogue: 0,0:04:17.06,0:04:19.40,Default,Takuya,0000,0000,0000,,Sounds like a junior-high excuse, though.
+Dialogue: 0,0:04:20.01,0:04:22.25,Default,Takuya,0000,0000,0000,,No, wait.
+Dialogue: 0,0:04:22.25,0:04:26.18,Default,Takuya,0000,0000,0000,,It could be Honjoji-san was \Nplanning to give me an answer.
+Dialogue: 0,0:04:26.18,0:04:31.17,Default,Takuya,0000,0000,0000,,Yeah, she's a quiet person. Thirty minutes \Nof silence might be business as usual!
+Dialogue: 0,0:04:31.17,0:04:33.40,Default,Takuya,0000,0000,0000,,Did I leave too soon?
+Dialogue: 0,0:04:34.03,0:04:35.80,Default,Takuya,0000,0000,0000,,No, there's no way.
+Dialogue: 0,0:04:35.80,0:04:38.35,Default,Takuya,0000,0000,0000,,This is me trying to twist things around.
+Dialogue: 0,0:04:39.97,0:04:41.26,Default,Takuya,0000,0000,0000,,Wh-Who's there?!
+Dialogue: 0,0:04:41.65,0:04:44.12,Default,Rika,0000,0000,0000,,Ohara-kun, I'm sorry about last night!
+Dialogue: 0,0:04:44.12,0:04:46.46,Default,Rika,0000,0000,0000,,I'd like to go out with you!
+Dialogue: 0,0:04:46.46,0:04:49.12,Default,Takuya,0000,0000,0000,,No, no! That's not going to happen!
+Dialogue: 0,0:04:49.51,0:04:50.81,Default,Takuya,0000,0000,0000,,Who is it?
+Dialogue: 0,0:04:51.89,0:04:54.32,Default,Gonda,0000,0000,0000,,Hi there, Ohara-san!
+Dialogue: 0,0:04:57.82,0:05:00.65,Default,Takuya,0000,0000,0000,,Gonda... What do you want?
+Dialogue: 0,0:05:00.65,0:05:03.00,Default,Gonda,0000,0000,0000,,Sorry to bug you on your day off.
+Dialogue: 0,0:05:03.00,0:05:05.41,Default,Gonda,0000,0000,0000,,I need to talk with you \Nabout something, Master.
+Dialogue: 0,0:05:04.64,0:05:05.41,top,Takuya,0000,0000,0000,,Gonda.
+Dialogue: 0,0:05:05.41,0:05:07.14,Default,Takuya,0000,0000,0000,,Give up on Komiya-san.
+Dialogue: 0,0:05:07.14,0:05:09.07,Default,Takuya,0000,0000,0000,,Office romances are a terrible idea.
+Dialogue: 0,0:05:09.07,0:05:11.63,Default,Gonda,0000,0000,0000,,Master, you're not doing so hot.
+Dialogue: 0,0:05:11.63,0:05:13.67,Default,Takuya,0000,0000,0000,,I told you, I'm not your master.
+Dialogue: 0,0:05:14.15,0:05:17.86,italics,Takuya,0000,0000,0000,,I don't understand romance or women at all.
+Dialogue: 0,0:05:17.86,0:05:20.53,italics,Takuya,0000,0000,0000,,I'm the one who needs some coaching!
+Dialogue: 0,0:05:20.53,0:05:23.39,Default,Gonda,0000,0000,0000,,It's not about Komiya-chan today.
+Dialogue: 0,0:05:24.41,0:05:26.11,Default,Gonda,0000,0000,0000,,It's about an app!
+Dialogue: 0,0:05:26.11,0:05:27.09,Default,Takuya,0000,0000,0000,,An app?
+Dialogue: 0,0:05:27.09,0:05:28.96,Default,Gonda,0000,0000,0000,,Right, a dating app!
+Dialogue: 0,0:05:28.96,0:05:31.27,Default,Gonda,0000,0000,0000,,I've gotten into this lately!
+Dialogue: 1,0:05:31.27,0:05:34.74,Default,Gonda,0000,0000,0000,,At first I thought these things \Nwere worthless junk.
+Dialogue: 0,0:05:31.27,0:05:36.90,sign_generic,text (pink),0000,0000,0000,,{\fs15\3c&HBD62F1&\c&HFAFDF8&\frz4.358\move(276,227,276,313)}Age 22 Chiba
+Dialogue: 0,0:05:31.27,0:05:36.90,sign_generic,text (blue),0000,0000,0000,,{\fs15\3c&HF8D878&\c&HFFFFFF&\frz4.083\move(456,213,456,301)}Age 20 Chiba
+Dialogue: 0,0:05:31.81,0:05:36.90,sign_generic,text (green),0000,0000,0000,,{\c&HFCFFFC&\3c&H75EDA0&\fs15\frz3.994\move(247,17,247,95)}Age 26 Saitama
+Dialogue: 0,0:05:31.81,0:05:36.90,sign_generic,text (orange),0000,0000,0000,,{\fs15\c&HFCFEFB&\3c&H30B3F5&\frz4.329\move(427,6,427,86)}Age 19 Tokyo
+Dialogue: 1,0:05:34.74,0:05:36.90,Default,Gonda,0000,0000,0000,,But, oh, the encounters you can have!
+Dialogue: 0,0:05:36.90,0:05:40.90,Default,Gonda,0000,0000,0000,,A woman's heart? I know all about that now!
+Dialogue: 0,0:05:40.90,0:05:42.87,italics,Gonda,0000,0000,0000,,I know all about it!
+Dialogue: 0,0:05:42.87,0:05:44.66,italics,Gonda,0000,0000,0000,,All about it! All about it!
+Dialogue: 0,0:05:44.66,0:05:46.27,Default,Takuya,0000,0000,0000,,Y-You serious?
+Dialogue: 0,0:05:46.27,0:05:48.29,Default,Gonda,0000,0000,0000,,What? You doubt me?
+Dialogue: 0,0:05:48.29,0:05:50.55,Default,Gonda,0000,0000,0000,,Want to join me, then, Master?
+Dialogue: 0,0:05:51.16,0:05:55.46,Default,Gonda,0000,0000,0000,,Today, I'm meeting up with someone \Nfrom the app. You should come along!
+Dialogue: 0,0:05:56.73,0:06:02.97,Default,Gonda,0000,0000,0000,,I {\i1}do{\i0} know all about it, but I'm a little \Ninsecure about meeting up with a woman.
+Dialogue: 0,0:06:03.63,0:06:04.97,Default,Takuya,0000,0000,0000,,Huh?
+Dialogue: 0,0:06:06.81,0:06:08.22,Default,Takuya,0000,0000,0000,,What?!
+Dialogue: 0,0:06:08.22,0:06:11.23,Default,Takuya,0000,0000,0000,,G-Gonda, that's you?!
+Dialogue: 0,0:06:11.23,0:06:13.29,Default,Gonda,0000,0000,0000,,Nice pic, huh?
+Dialogue: 0,0:06:13.29,0:06:15.80,Default,Gonda,0000,0000,0000,,I've spent sixty thousand on this dating app!
+Dialogue: 0,0:06:15.80,0:06:16.88,Default,Takuya,0000,0000,0000,,Sixty thousand?!
+Dialogue: 0,0:06:16.88,0:06:18.98,Default,Takuya,0000,0000,0000,,These apps cost that much?
+Dialogue: 0,0:06:18.98,0:06:21.00,Default,Gonda,0000,0000,0000,,That's a typical amount.
+Dialogue: 0,0:06:21.00,0:06:25.96,Default,Gonda,0000,0000,0000,,Everyone's going all-in on apps right now, \Nso it costs that much to get in the door!
+Dialogue: 0,0:06:26.75,0:06:30.61,Default,Gonda,0000,0000,0000,,Everyone at work who got married \Nrecently got started with an app.
+Dialogue: 0,0:06:30.61,0:06:33.11,Default,Gonda,0000,0000,0000,,Like Yoshimura-san at the \Nhead office and Imai-san!
+Dialogue: 0,0:06:33.11,0:06:34.61,Default,Takuya,0000,0000,0000,,Oh, they did?
+Dialogue: 0,0:06:34.61,0:06:36.75,Default,Gonda,0000,0000,0000,,Yes, they just don't mention it.
+Dialogue: 0,0:06:37.06,0:06:39.55,Default,Gonda,0000,0000,0000,,I think it'd be fine if they did, though.
+Dialogue: 0,0:06:39.55,0:06:40.92,Default,Gonda,0000,0000,0000,,So many people use them.
+Dialogue: 0,0:06:40.92,0:06:44.64,Default,Gonda,0000,0000,0000,,The era of drinking parties \Nand mixers is behind us.
+Dialogue: 0,0:06:44.64,0:06:46.22,Default,Takuya,0000,0000,0000,,Oh yeah?
+Dialogue: 0,0:06:46.59,0:06:49.64,Default,Takuya,0000,0000,0000,,Oh, but don't you have your \Nsights set on Komiya-san?
+Dialogue: 0,0:06:49.64,0:06:51.12,Default,Gonda,0000,0000,0000,,You bet.
+Dialogue: 0,0:06:51.12,0:06:53.39,Default,Gonda,0000,0000,0000,,But that's like a dream.
+Dialogue: 0,0:06:53.93,0:06:58.62,Default,Gonda,0000,0000,0000,,I'm not getting any closer to being with her, \Nbut I'm getting older all the time.
+Dialogue: 0,0:06:59.23,0:07:02.88,Default,Gonda,0000,0000,0000,,The one and only asset I have is youth!
+Dialogue: 0,0:07:03.25,0:07:06.93,Default,Gonda,0000,0000,0000,,I don't look like much, \Nand I don't get paid much.
+Dialogue: 0,0:07:06.93,0:07:09.99,Default,Gonda,0000,0000,0000,,No one's eager to marry a guy like me.
+Dialogue: 0,0:07:10.41,0:07:13.33,Default,Gonda,0000,0000,0000,,I want to find a companion \Nwhile I'm young at least.
+Dialogue: 0,0:07:13.65,0:07:16.72,Default,Takuya,0000,0000,0000,,So, why am I here with you?
+Dialogue: 0,0:07:16.72,0:07:19.89,Default,Gonda,0000,0000,0000,,Because, Master, I'm in a bad slump.
+Dialogue: 0,0:07:20.38,0:07:25.47,Default,Gonda,0000,0000,0000,,At first I tried contacting cutie after cutie, \Nbut they didn't give me the time of day.
+Dialogue: 0,0:07:25.91,0:07:29.30,Default,Gonda,0000,0000,0000,,Then, when I tried sticking \Nto my own league...
+Dialogue: 0,0:07:27.68,0:07:29.30,sign_generic,text,0000,0000,0000,,{\an8\b1\3c&H171717&\c&H337D91&\fade(150,1)}¥5
+Dialogue: 0,0:07:29.64,0:07:32.65,flashback,gloomy woman,0000,0000,0000,,I can see spirits. It's true.
+Dialogue: 0,0:07:32.65,0:07:35.68,Default,Gonda,0000,0000,0000,,Almost all of those women were kinda scary.
+Dialogue: 0,0:07:36.07,0:07:38.10,Default,Gonda,0000,0000,0000,,I've lost all my confidence.
+Dialogue: 0,0:07:38.10,0:07:40.56,Default,Takuya,0000,0000,0000,,What happened to all that energy you had?
+Dialogue: 0,0:07:40.86,0:07:44.19,Default,Gonda,0000,0000,0000,,Here's where I'm at now.
+Dialogue: 0,0:07:44.19,0:07:46.78,sign_generic,text,0000,0000,0000,,{\b1\fs15\pos(478,238)\bord1,5\c&H3E21C3&\3c&H262626&}Say what
+Dialogue: 0,0:07:45.18,0:07:46.78,Default,Takuya,0000,0000,0000,,You're wearing that on a date?
+Dialogue: 0,0:07:46.78,0:07:49.28,Default,Gonda,0000,0000,0000,,Oh, it's not a date today.
+Dialogue: 0,0:07:49.28,0:07:53.29,sign_generic,text,0000,0000,0000,,{\an9\b1\c&H3016B8&\3c&H000000&}Say what you will
+Dialogue: 0,0:07:49.28,0:07:53.29,Default,Gonda,0000,0000,0000,,This is a happi coat for an idol \Ngroup called Ambitious Seven.
+Dialogue: 0,0:07:53.29,0:07:55.23,Default,Gonda,0000,0000,0000,,I'm a huge fan.
+Dialogue: 0,0:07:55.23,0:07:57.92,Default,Gonda,0000,0000,0000,,There are communities on the dating app.
+Dialogue: 0,0:07:57.92,0:08:00.21,Default,Gonda,0000,0000,0000,,I met this oddball girl who's an Am7 fan,
+Dialogue: 0,0:07:58.45,0:08:02.67,sign_generic,text (top),0000,0000,0000,,{\fs12\b0\bord0\frz16.27\fade(200,1)\pos(276,30)\c&HD5D06A&}Communities
+Dialogue: 0,0:07:58.45,0:08:02.67,sign_generic,text (upper left),0000,0000,0000,,{\fs13\b1\bord0\frz15.52\pos(340,40)}Community List
+Dialogue: 0,0:07:58.45,0:08:02.67,sign_generic,text (upper right),0000,0000,0000,,{\fs10\b1\bord0\frz15.52\c&HE09A6E&\pos(406,33)}Display
+Dialogue: 0,0:07:58.45,0:08:02.67,sign_generic,text (upper left icon),0000,0000,0000,,{\fs10\b1\bord0\pos(244,200)\frz15.52}Western music
+Dialogue: 0,0:07:58.45,0:08:02.67,sign_generic,text (upper right icon),0000,0000,0000,,{\fs10\b1\bord0\frz15.52\pos(403,157)}Idols
+Dialogue: 0,0:07:58.45,0:08:02.67,sign_generic,text (lower left icon),0000,0000,0000,,{\fs10\b1\bord0\frz15.52\pos(281,337)}Anime
+Dialogue: 0,0:07:58.45,0:08:02.67,sign_generic,text (lower right icon),0000,0000,0000,,{\fs10\b1\bord0\frz15.52\pos(442,291)}Comedy
+Dialogue: 0,0:07:58.45,0:08:02.67,sign_generic,text (inside lower right icon),0000,0000,0000,,{\fs10\b1\bord0\frz15.52\pos(411,191)\fnComic Sans MS}What the heck?
+Dialogue: 0,0:08:00.21,0:08:02.67,Default,Gonda,0000,0000,0000,,and we ended up geeking out over them.
+Dialogue: 0,0:08:02.67,0:08:05.33,Default,Gonda,0000,0000,0000,,Then we decided to do an offline Am7 thing,
+Dialogue: 0,0:08:05.33,0:08:07.86,Default,Gonda,0000,0000,0000,,and this happi coat is so she'll recognize me.
+Dialogue: 0,0:08:07.86,0:08:10.35,Default,Takuya,0000,0000,0000,,That's something you do on a dating app?
+Dialogue: 0,0:08:10.68,0:08:15.43,sign_generic,text (top line),0000,0000,0000,,{\an7\bord0\p1\fscy220\alpha&H20&\c&HC34AEB&}m 0 0 l 200 0 200 35 0 35
+Dialogue: 0,0:08:10.68,0:08:15.43,sign_generic,text (next fully visible line),0000,0000,0000,,{\bord0\fs15\pos(110,78)}Age 28 Tokyo\N I adore Mikki from Am7.\N I'm looking for someone \Nwho'll talk with me about her.
+Dialogue: 0,0:08:10.92,0:08:15.43,Default,Gonda,0000,0000,0000,,She's older than me, and sometimes \Nidol otaku can be unhinged.
+Dialogue: 0,0:08:15.43,0:08:19.24,Default,Gonda,0000,0000,0000,,Master, if she seems dangerous, \Nget me out of there.
+Dialogue: 0,0:08:19.24,0:08:21.27,Default,Takuya,0000,0000,0000,,{\i1}That's{\i0} what I'm doing here?!
+Dialogue: 0,0:08:25.78,0:08:28.28,sign_generic,text (right side),0000,0000,0000,,{\fs12\b1\bord1\3c&H252527&\c&H331483&\move(404,264,404,307)}Mikki
+Dialogue: 0,0:08:25.78,0:08:28.28,sign_generic,text (hems),0000,0000,0000,,{\fs8\b1\3c&H453748&\c&HECE9EB&\move(253,173,253,212)}Ambitious \NSeven
+Dialogue: 0,0:08:25.78,0:08:28.28,sign_generic,text (hems),0000,0000,0000,,{\fs8\b1\3c&H453748&\c&HECE9EB&\move(375,173,375,212)}Ambitious \NSeven
+Dialogue: 0,0:08:28.28,0:08:31.00,italics,Takuya,0000,0000,0000,,That's what modern romance looks like?
+Dialogue: 0,0:08:32.53,0:08:35.32,italics,Takuya,0000,0000,0000,,Well, I'm no different from Gonda.
+Dialogue: 0,0:08:35.76,0:08:38.82,italics,Takuya,0000,0000,0000,,My salary's low, and I'm not attractive.
+Dialogue: 0,0:08:38.82,0:08:40.67,italics,Takuya,0000,0000,0000,,And youth won't last forever.
+Dialogue: 0,0:08:41.60,0:08:45.33,italics,Takuya,0000,0000,0000,,I'm not the sort one wants to marry.
+Dialogue: 0,0:08:52.10,0:08:54.04,Default,Kaori,0000,0000,0000,,Come on, let's go!
+Dialogue: 0,0:08:54.43,0:08:57.43,sign_generic,text,0000,0000,0000,,{\an9\fnGeorgia\b1\3c&H000000&\c&H37D7FA&}Mikki fan
+Dialogue: 0,0:08:55.05,0:08:57.43,Default,Kaori,0000,0000,0000,,I've got something to say!
+Dialogue: 0,0:08:57.43,0:09:00.31,sign_generic,text,0000,0000,0000,,{\an9\fnGeorgia\b1\3c&H000000&\c&H37D7FA&}Mikki fan
+Dialogue: 0,0:08:57.78,0:09:00.31,Default,Kaori,0000,0000,0000,,Mikki sure is the cutest!
+Dialogue: 0,0:09:01.03,0:09:03.69,Default,Gonda,0000,0000,0000,,I finally found you, Princess!
+Dialogue: 0,0:09:03.69,0:09:05.11,Default,both,0000,0000,0000,,Mikki! Mikki!
+Dialogue: 0,0:09:05.11,0:09:07.88,Default,both,0000,0000,0000,,10^40! 10^44! 10^48! 10^52!
+Dialogue: 0,0:09:07.88,0:09:12.45,Default,both,0000,0000,0000,,10^56! 10^60! 10^64! 10^68!
+Dialogue: 0,0:09:12.45,0:09:15.59,Default,both,0000,0000,0000,,Mikki's so cute!
+Dialogue: 0,0:09:13.28,0:09:18.45,sign_generic,text (Kaori's happi coat),0000,0000,0000,,{\an7\b1\fs18\fade(200,1)\3c&HBE9CE5&\c&H5022AF&}Pardon my sauce
+Dialogue: 0,0:09:15.98,0:09:17.39,Default,Gonda,0000,0000,0000,,Kaori!
+Dialogue: 0,0:09:17.39,0:09:18.45,Default,Kaori,0000,0000,0000,,Gon-chan?!
+Dialogue: 0,0:09:19.25,0:09:22.83,Default,Kaori,0000,0000,0000,,Anyone who can keep up \Nwith the Mikki Mix on demand
+Dialogue: 0,0:09:23.19,0:09:25.63,Default,Kaori,0000,0000,0000,,is one cringey Mikki fan.
+Dialogue: 0,0:09:26.09,0:09:27.77,Default,Kaori,0000,0000,0000,,Well, that's how it goes.
+Dialogue: 0,0:09:27.77,0:09:30.70,Default,Kaori,0000,0000,0000,,Am7 Mikki fans are weirdos.
+Dialogue: 0,0:09:30.70,0:09:31.84,Default,Gonda,0000,0000,0000,,Kaori!
+Dialogue: 0,0:09:31.84,0:09:34.69,Default,Gonda,0000,0000,0000,,You don't look anything \Nlike your profile image!
+Dialogue: 0,0:09:31.84,0:09:36.10,sign_generic,text (heading),0000,0000,0000,,{\an7\bord0\p1\fscy220\alpha&H20&\c&HC34AEB&}m 0 0 l 200 0 200 40 0 40
+Dialogue: 1,0:09:31.84,0:09:36.10,sign_generic,text (heading),0000,0000,0000,,{\bord0\fs15\pos(110,78)}Age 28 Tokyo\N I adore Mikki from Am7.\N I'm looking for someone \Nwho'll talk with me about her.
+Dialogue: 0,0:09:34.69,0:09:36.10,Default,Kaori,0000,0000,0000,,Oh, that?
+Dialogue: 0,0:09:36.10,0:09:39.41,Default,Kaori,0000,0000,0000,,Apps can be scary and all.
+Dialogue: 0,0:09:39.41,0:09:42.34,Default,Kaori,0000,0000,0000,,You can't go revealing everything up front.
+Dialogue: 0,0:09:42.77,0:09:48.36,Default,Kaori,0000,0000,0000,,But I couldn't help wanting to \Ntalk Am7 with you, so here I am.
+Dialogue: 0,0:09:49.59,0:09:52.18,Default,Gonda,0000,0000,0000,,Th-Thank you for that.
+Dialogue: 0,0:09:52.18,0:09:54.37,Default,Kaori,0000,0000,0000,,Aw, stop talking like that.
+Dialogue: 0,0:09:54.37,0:09:56.37,Default,Kaori,0000,0000,0000,,Just talk like you do in the community.
+Dialogue: 0,0:09:56.37,0:09:58.91,Default,Kaori,0000,0000,0000,,We already know each other's true nature.
+Dialogue: 0,0:09:58.91,0:10:00.74,Default,Gonda,0000,0000,0000,,Th-That's true.
+Dialogue: 0,0:10:02.30,0:10:03.75,italics,Takuya,0000,0000,0000,,I'm going home.
+Dialogue: 0,0:10:04.37,0:10:09.13,sign_generic,text (top banner),0000,0000,0000,,{\fade(200,1)\an7\b1\c&H351111&\3c&H1A686D&}Ambitious Seven
+Dialogue: 0,0:10:04.72,0:10:06.63,Default,Gonda,0000,0000,0000,,Wow, these outfits!
+Dialogue: 0,0:10:06.63,0:10:09.13,Default,Kaori,0000,0000,0000,,This takes me back! Let's get photos!
+Dialogue: 0,0:10:09.13,0:10:11.53,Default,Kaori,0000,0000,0000,,I love how Mikki's the only one with a ribbon!
+Dialogue: 0,0:10:11.53,0:10:12.59,Default,Kaori,0000,0000,0000,,So cute!
+Dialogue: 0,0:10:12.59,0:10:14.86,Default,Gonda,0000,0000,0000,,She didn't have this ribbon at first.
+Dialogue: 0,0:10:14.86,0:10:16.84,Default,Kaori,0000,0000,0000,,No way, she always had it.
+Dialogue: 0,0:10:16.84,0:10:18.72,Default,Gonda,0000,0000,0000,,Nope, she added it later.
+Dialogue: 0,0:10:19.26,0:10:23.23,Default,Gonda,0000,0000,0000,,I saw all their live shows from \Nthat era, so I know all about it.
+Dialogue: 0,0:10:23.23,0:10:25.78,Default,Gonda,0000,0000,0000,,You didn't see them all, did you?
+Dialogue: 0,0:10:26.44,0:10:28.46,Default,Kaori,0000,0000,0000,,But I had to work!
+Dialogue: 0,0:10:28.46,0:10:30.61,Default,Gonda,0000,0000,0000,,Now you see I'm the bigger fan?
+Dialogue: 0,0:10:30.61,0:10:33.87,Default,Kaori,0000,0000,0000,,Don't let it go to your head, Gon.
+Dialogue: 0,0:10:30.61,0:10:33.87,italicstop,idols,0000,0000,0000,,One! Ten! Hundred! Thousand! Ten thousand!
+Dialogue: 0,0:10:33.87,0:10:36.78,italics,idols,0000,0000,0000,,10^8! 10^12! 10^16! 10^20!
+Dialogue: 0,0:10:36.78,0:10:39.60,italics,idols,0000,0000,0000,,10^24! 10^28! 10^32! 10^36!
+Dialogue: 0,0:10:39.60,0:10:42.31,italics,idols,0000,0000,0000,,10^40! 10^44! 10^48! 10^52!
+Dialogue: 0,0:10:42.31,0:10:46.89,italics,idols,0000,0000,0000,,10^56! 10^60! 10^64! 10^68!
+Dialogue: 0,0:10:46.89,0:10:49.50,italics,idols,0000,0000,0000,,Mikki's so cute!
+Dialogue: 0,0:10:51.64,0:10:54.05,Default,Kaori,0000,0000,0000,,What, it's this late already?
+Dialogue: 0,0:10:54.05,0:10:57.33,Default,Kaori,0000,0000,0000,,Wow, we were talking forever.
+Dialogue: 0,0:10:57.33,0:10:59.81,Default,Gonda,0000,0000,0000,,It's kinda like being back in school.
+Dialogue: 0,0:11:00.56,0:11:04.42,Default,Kaori,0000,0000,0000,,But I've got somewhere to go \Nafter this. Sorry.
+Dialogue: 0,0:11:04.42,0:11:07.10,Default,Gonda,0000,0000,0000,,Oh, okay. That's cool.
+Dialogue: 0,0:11:07.10,0:11:08.94,Default,Gonda,0000,0000,0000,,Maybe if you have time again...
+Dialogue: 0,0:11:08.94,0:11:10.11,Default,Kaori,0000,0000,0000,,Hey, Gon-chan.
+Dialogue: 0,0:11:10.11,0:11:11.69,Default,Kaori,0000,0000,0000,,Let's talk over the phone tonight.
+Dialogue: 0,0:11:11.69,0:11:12.32,Default,Gonda,0000,0000,0000,,Huh?!
+Dialogue: 0,0:11:12.32,0:11:15.85,Default,Kaori,0000,0000,0000,,I want to talk more with you about Am7.
+Dialogue: 0,0:11:16.21,0:11:17.13,Default,Gonda,0000,0000,0000,,Okay, sure.
+Dialogue: 0,0:11:17.13,0:11:19.41,Default,Kaori,0000,0000,0000,,Really? Okay, I'll give you my number.
+Dialogue: 0,0:11:19.66,0:11:21.16,Default,Gonda,0000,0000,0000,,It's okay if I call?
+Dialogue: 0,0:11:21.16,0:11:25.12,Default,Kaori,0000,0000,0000,,It's fine. I've got time starting \Nat about 10 PM every night.
+Dialogue: 0,0:11:25.12,0:11:27.69,Default,Kaori,0000,0000,0000,,Oh wait, I never paid for the karaoke.
+Dialogue: 0,0:11:27.69,0:11:29.16,Default,Gonda,0000,0000,0000,,Don't worry about it.
+Dialogue: 0,0:11:29.16,0:11:31.00,Default,Kaori,0000,0000,0000,,No, I insist.
+Dialogue: 0,0:11:31.00,0:11:35.59,Default,Kaori,0000,0000,0000,,Apps are amazing. \NI've never had this much fun.
+Dialogue: 0,0:11:35.59,0:11:36.98,Default,Kaori,0000,0000,0000,,Talk to you tonight.
+Dialogue: 0,0:11:40.32,0:11:43.64,Default,Gonda,0000,0000,0000,,Totally. Apps {\i1}are{\i0} amazing.
+Dialogue: 0,0:11:45.48,0:11:48.12,italics,idol,0000,0000,0000,,Thanks for coming to our show!
+Dialogue: 0,0:12:01.28,0:12:03.29,sign_generic,text (top),0000,0000,0000,,{\bord0\b1\fs15\c&HE68939&\frz353.1\frx12\fry28\move(515,-12,515,133)}\hJTC Tourist\N JTC Travel
+Dialogue: 0,0:12:07.05,0:12:09.80,italics,Takuya,0000,0000,0000,,Looks like Honjoji-san's off today.
+Dialogue: 0,0:12:09.80,0:12:11.59,Default,Gonda,0000,0000,0000,,Master, get a load of this.
+Dialogue: 0,0:12:11.92,0:12:14.20,Default,Gonda,0000,0000,0000,,I talked with Kaori \Non the phone again yesterday.
+Dialogue: 0,0:12:14.20,0:12:15.98,Default,Gonda,0000,0000,0000,,That's three days in a row!
+Dialogue: 0,0:12:15.98,0:12:18.55,Default,Gonda,0000,0000,0000,,We talk so much together!
+Dialogue: 0,0:12:18.55,0:12:20.92,Default,Gonda,0000,0000,0000,,It feels like we've been friends for years!
+Dialogue: 0,0:12:20.92,0:12:22.76,Default,Gonda,0000,0000,0000,,Never would have happened \Nif we'd met normally!
+Dialogue: 0,0:12:22.76,0:12:24.48,Default,Gonda,0000,0000,0000,,Apps are the best!
+Dialogue: 0,0:12:24.90,0:12:26.57,Default,Takuya,0000,0000,0000,,Good for you.
+Dialogue: 0,0:12:27.37,0:12:31.78,italics,Takuya,0000,0000,0000,,Suddenly, Gonda's got a fulfilling life?
+Dialogue: 0,0:12:33.79,0:12:35.03,Default,Gonda,0000,0000,0000,,Master.
+Dialogue: 0,0:12:35.78,0:12:38.84,Default,Gonda,0000,0000,0000,,I'm going to do it. I've decided!
+Dialogue: 0,0:12:39.52,0:12:43.55,Default,Gonda,0000,0000,0000,,I'm going to marry Kaori!
+Dialogue: 0,0:12:45.23,0:12:46.28,Default,Takuya,0000,0000,0000,,Huh?
+Dialogue: 0,0:12:57.54,0:13:00.58,Default,Gonda,0000,0000,0000,,I'm going to marry Kaori!
+Dialogue: 0,0:13:00.26,0:13:01.67,sign_generic,text (pink; top),0000,0000,0000,,{\fnGeorgia\bord0\b1\frz354.1\frx8\fry16\c&H3F355C&\move(319,121,319,-3)}Bar and Grill Tonton
+Dialogue: 0,0:13:00.58,0:13:02.38,Default,Gonda,0000,0000,0000,,What do you think, Master?
+Dialogue: 0,0:13:02.38,0:13:05.15,Default,Takuya,0000,0000,0000,,I'm not sure how to answer.
+Dialogue: 0,0:13:05.15,0:13:07.98,Default,Takuya,0000,0000,0000,,Why are we hanging out so much?
+Dialogue: 0,0:13:08.69,0:13:10.65,Default,Takuya,0000,0000,0000,,Don't you think you're a little hasty?
+Dialogue: 0,0:13:10.65,0:13:12.33,Default,Takuya,0000,0000,0000,,You still don't know what \Nkind of person she is.
+Dialogue: 0,0:13:12.33,0:13:14.15,Default,Gonda,0000,0000,0000,,Oh yes, I do!
+Dialogue: 0,0:13:15.19,0:13:17.90,italics,Takuya,0000,0000,0000,,I want to tell him not to rush into this.
+Dialogue: 0,0:13:17.90,0:13:20.95,italics,Takuya,0000,0000,0000,,But I rushed into it myself, \Nso what right do I have?
+Dialogue: 0,0:13:20.95,0:13:22.78,Default,Gonda,0000,0000,0000,,Marry me, Kaori!
+Dialogue: 0,0:13:24.40,0:13:27.54,Default,Gonda,0000,0000,0000,,Maybe I should be less direct than that.
+Dialogue: 0,0:13:27.92,0:13:31.06,italics,Takuya,0000,0000,0000,,I'm not really sure, but wow, that energy.
+Dialogue: 0,0:13:34.02,0:13:35.42,Default,Takuya,0000,0000,0000,,Hey, Gonda.
+Dialogue: 0,0:13:35.68,0:13:38.93,Default,Takuya,0000,0000,0000,,Why do you want to get married so badly?
+Dialogue: 0,0:13:41.13,0:13:46.26,sign_generic,text (top),0000,0000,0000,,{\c&H35C9D3&\bord0\b1\fs15\frz355.9\frx10\fry10\move(366,174,366,234)}Mengyomen Ramen
+Dialogue: 0,0:13:41.13,0:13:46.26,sign_generic,text (small sign),0000,0000,0000,,{\fnGeorgia\fs15\3c&H425881&\c&H202547&\move(355,271,355,330)}Open
+Dialogue: 1,0:13:41.39,0:13:43.99,Default,Gonda,0000,0000,0000,,Is it weird to want to get married?
+Dialogue: 1,0:13:43.99,0:13:48.49,Default,Takuya,0000,0000,0000,,Well, not many people around me do.
+Dialogue: 0,0:13:48.97,0:13:52.48,Default,Gonda,0000,0000,0000,,You know, I was poor when I was a kid.
+Dialogue: 0,0:13:52.48,0:13:55.53,Default,Gonda,0000,0000,0000,,Oh, please don't tell Keisuke-san about this.
+Dialogue: 0,0:13:55.53,0:13:57.85,Default,Gonda,0000,0000,0000,,He'll turn anything into a joke.
+Dialogue: 0,0:13:57.85,0:13:59.11,Default,Takuya,0000,0000,0000,,S-Sure.
+Dialogue: 0,0:14:00.08,0:14:02.54,Default,Gonda,0000,0000,0000,,My father was a little problematic.
+Dialogue: 0,0:14:02.54,0:14:05.95,Default,Gonda,0000,0000,0000,,He was in loads of debt, and \Nall my parents did was fight.
+Dialogue: 0,0:14:06.36,0:14:08.95,Default,Gonda,0000,0000,0000,,My big brother and I were close, though.
+Dialogue: 0,0:14:08.95,0:14:12.35,Default,Gonda,0000,0000,0000,,I don't have many good childhood memories.
+Dialogue: 0,0:14:08.95,0:14:12.83,sign_generic,text,0000,0000,0000,,{\fs8\3c&H485C44&\c&H618E9C&\frz101.4\move(194,205,182,207)\fade(1,600)}Full-Color Field Guide \Nto Japanese Fungi
+Dialogue: 0,0:14:13.00,0:14:17.34,Default,Gonda,0000,0000,0000,,I ate lots of ramen and such \Nback then, and now I love it.
+Dialogue: 0,0:14:17.34,0:14:18.50,Default,Takuya,0000,0000,0000,,You eat too much.
+Dialogue: 0,0:14:18.89,0:14:21.74,Default,Gonda,0000,0000,0000,,I was a big dummy who was no good at school,
+Dialogue: 0,0:14:21.74,0:14:24.35,Default,Gonda,0000,0000,0000,,but thankfully I managed to land a job.
+Dialogue: 0,0:14:24.89,0:14:27.24,Default,Gonda,0000,0000,0000,,My brother works for the government.
+Dialogue: 0,0:14:27.24,0:14:28.79,Default,Gonda,0000,0000,0000,,Not bad, huh?
+Dialogue: 0,0:14:30.05,0:14:34.94,Default,Gonda,0000,0000,0000,,I guess that's why I yearn for \Na proper home life or something.
+Dialogue: 0,0:14:35.22,0:14:37.69,Default,Gonda,0000,0000,0000,,It doesn't have to be anything special,
+Dialogue: 0,0:14:37.69,0:14:41.74,Default,Gonda,0000,0000,0000,,but I want to marry someone I love, \Nbe blessed with some cute kids,
+Dialogue: 0,0:14:41.74,0:14:43.69,Default,Gonda,0000,0000,0000,,and enjoy life.
+Dialogue: 0,0:14:44.20,0:14:47.87,Default,Gonda,0000,0000,0000,,I have a feeling I could do that with Kaori.
+Dialogue: 0,0:14:48.70,0:14:53.39,Default,Gonda,0000,0000,0000,,Having kids would be great. \NI'd be such a loving father.
+Dialogue: 0,0:14:53.39,0:14:57.73,Default,Takuya,0000,0000,0000,,You have some romantic ideas, \Nwhich surprises me.
+Dialogue: 0,0:14:57.73,0:14:59.69,Default,Gonda,0000,0000,0000,,I said it because it's you, Master!
+Dialogue: 0,0:14:59.69,0:15:02.08,Default,Gonda,0000,0000,0000,,It must sound gross, coming \Nfrom a guy who looks like me.
+Dialogue: 0,0:15:02.08,0:15:03.84,Default,Gonda,0000,0000,0000,,Yeah, I could never hope to...
+Dialogue: 0,0:15:03.84,0:15:05.55,Default,Takuya,0000,0000,0000,,Give it a shot, Gonda.
+Dialogue: 0,0:15:06.05,0:15:07.49,Default,Takuya,0000,0000,0000,,I've got your back.
+Dialogue: 0,0:15:07.49,0:15:09.15,Default,Gonda,0000,0000,0000,,Oh yeah, you bet.
+Dialogue: 0,0:15:09.15,0:15:10.61,Default,Gonda,0000,0000,0000,,I'm gonna do it.
+Dialogue: 0,0:15:14.52,0:15:16.69,italics,Kaori,0000,0000,0000,,Gon-chan, what's up?
+Dialogue: 0,0:15:16.69,0:15:19.33,Default,Gonda,0000,0000,0000,,Kaori, could we meet up now?
+Dialogue: 0,0:15:19.33,0:15:23.81,italics,Kaori,0000,0000,0000,,Tonight? Sorry, weekdays are no good for me.
+Dialogue: 0,0:15:23.81,0:15:26.45,Default,Gonda,0000,0000,0000,,Please! The sooner the better.
+Dialogue: 0,0:15:26.45,0:15:30.04,italics,Kaori,0000,0000,0000,,Well, okay, if it's quick.
+Dialogue: 0,0:15:31.41,0:15:32.81,Default,Kaori,0000,0000,0000,,Thanks for waiting, Gon-chan.
+Dialogue: 0,0:15:34.78,0:15:35.96,Default,Kaori,0000,0000,0000,,What's wrong?
+Dialogue: 0,0:15:37.42,0:15:41.49,Default,Gonda,0000,0000,0000,,Kaori, let's date and eventually get married!
+Dialogue: 0,0:15:51.73,0:15:54.41,Default,Kaori,0000,0000,0000,,Do you mean that?
+Dialogue: 0,0:15:54.41,0:15:56.43,Default,Gonda,0000,0000,0000,,Of course I do! Of course.
+Dialogue: 0,0:16:05.93,0:16:08.11,Default,Kaori,0000,0000,0000,,Gon-chan, come with me.
+Dialogue: 0,0:16:29.40,0:16:31.97,Default,teacher,0000,0000,0000,,Oh, Ema-san. Hello.
+Dialogue: 0,0:16:31.97,0:16:34.93,Default,Kaori,0000,0000,0000,,Sorry I'm a little late.
+Dialogue: 0,0:16:34.93,0:16:38.06,Default,teacher,0000,0000,0000,,Mok-kun, look who's here for you.
+Dialogue: 0,0:16:38.56,0:16:41.31,sign_generic,text (top),0000,0000,0000,,{\b1`\bord0\c&H3E5271&\move(162,105,162,148)}Tokyo Certified \NDay Care
+Dialogue: 0,0:16:38.56,0:16:41.31,sign_generic,text (bottom),0000,0000,0000,,{\b1`\bord0\c&H3E5271&\move(480,105,480,148)}Takenoko Kids
+Dialogue: 0,0:16:41.31,0:16:43.82,sign_generic,text,0000,0000,0000,,{\an8\b1\bord0\c&H152750&\fs25}Certified Day Care
+Dialogue: 0,0:17:01.54,0:17:05.71,Default,Kaori,0000,0000,0000,,Working while raising a child isn't easy.
+Dialogue: 0,0:17:06.67,0:17:09.31,Default,Kaori,0000,0000,0000,,Gon-chan, you still mean it?
+Dialogue: 0,0:17:09.31,0:17:11.48,Default,Kaori,0000,0000,0000,,Because I'm a single mother.
+Dialogue: 0,0:17:20.42,0:17:22.60,Default,Kaori,0000,0000,0000,,It's okay, don't force yourself.
+Dialogue: 0,0:17:24.09,0:17:25.78,Default,Kaori,0000,0000,0000,,See ya, Gon-chan.
+Dialogue: 0,0:17:32.57,0:17:35.33,sign_generic,text,0000,0000,0000,,{\bord0\b1\fnTimes New Roman\frz354.1\pos(353,269)\fs25\c&HEE9A95&\frx10\fry28}Deep Sea Bar
+Dialogue: 0,0:17:33.68,0:17:35.33,Default,Takuya,0000,0000,0000,,Single mother?
+Dialogue: 0,0:17:35.85,0:17:38.03,Default,Gonda,0000,0000,0000,,It doesn't bother me at all.
+Dialogue: 0,0:17:38.03,0:17:41.41,Default,Gonda,0000,0000,0000,,I-I might have panicked for a moment, though.
+Dialogue: 0,0:17:41.41,0:17:43.74,Default,Takuya,0000,0000,0000,,So, what'll you do?
+Dialogue: 0,0:17:45.72,0:17:47.84,Default,Gonda,0000,0000,0000,,What'll I do? Well...
+Dialogue: 0,0:17:56.20,0:18:00.40,italics,Gonda,0000,0000,0000,,I've got to talk to Kaori again.
+Dialogue: 0,0:18:01.60,0:18:04.10,sign_generic,text,0000,0000,0000,,{\bord0\b1`\c&H8F7862&\frz3.718\frx4\fry338\move(251,271,251,314)}Bank
+Dialogue: 0,0:18:06.86,0:18:09.86,sign_generic,text (top half),0000,0000,0000,,{\an9\bord1\p1\fscy220\alpha&H20&\c&HFCFEFE&\3c&H000000&}m 0 0 l 200 0 200 50 0 50
+Dialogue: 1,0:18:06.86,0:18:09.86,sign_generic,text (top half),0000,0000,0000,,{\bord0\fs12\an7\pos(436,16)}Deposits made via other firms are listed \Nin the description box, and the date on\N which they are payable is displayed on\N the corresponding line.\N Furthermore, the exact time a deposit\N is payable varies depending on the type\N of firm involved. Please ask a teller for\N details.
+Dialogue: 0,0:18:08.46,0:18:11.16,italics,Gonda,0000,0000,0000,,I can afford to support a child.
+Dialogue: 0,0:18:11.16,0:18:12.28,Default,Komiya,0000,0000,0000,,Gonda-san.
+Dialogue: 0,0:18:12.81,0:18:15.07,Default,Komiya,0000,0000,0000,,You seem kind of down today.
+Dialogue: 0,0:18:15.07,0:18:17.03,Default,Gonda,0000,0000,0000,,N-Nothing's wrong.
+Dialogue: 0,0:18:17.03,0:18:18.63,Default,Komiya,0000,0000,0000,,No? Okay.
+Dialogue: 0,0:18:25.29,0:18:26.04,sign_generic,text (green),0000,0000,0000,,{\b1\bord0\pos(353,134)\c&H374F4C&}See ya
+Dialogue: 0,0:18:25.29,0:18:26.04,sign_generic,text (between bubbles),0000,0000,0000,,{\3c&HBFB394&\c&HFBEFE3&\fs12\pos(312,191)}Today
+Dialogue: 0,0:18:25.29,0:18:26.04,sign_generic,text (white),0000,0000,0000,,{\fs15\bord0\c&H525554&\pos(279,304)}Kaori, sorry about the other day!
+Dialogue: 0,0:18:26.04,0:18:26.79,sign_generic,text (between bubbles),0000,0000,0000,,{\3c&HBFB394&\c&HFBEFE3&\fs12\pos(312,57)}Today
+Dialogue: 0,0:18:26.04,0:18:26.79,sign_generic,text (white),0000,0000,0000,,{\fs15\bord0\c&H525554&\pos(279,170)}Kaori, sorry about the other day!
+Dialogue: 0,0:18:26.04,0:18:26.79,sign_generic,text (new white),0000,0000,0000,,{\fs15\c&H525554&\an7\3c&HFBFEFB&\pos(187,285)}I'd like you to hear me out\N one more time.
+Dialogue: 0,0:18:26.79,0:18:29.30,sign_generic,text (new white),0000,0000,0000,,{\fs15\c&H525554&\an7\3c&HFBFEFB&\pos(186,124)}I'd like you to hear me out\N one more time.
+Dialogue: 0,0:18:26.79,0:18:29.30,sign_generic,text (new white),0000,0000,0000,,{\fs15\c&H525554&\an7\3c&HFBFEFB&\pos(187,285)}I'm waiting at the restaurant where\N we looked at pics together!!
+Dialogue: 0,0:18:39.64,0:18:42.23,Default,waitress,0000,0000,0000,,You can get drinks over there.
+Dialogue: 0,0:18:42.23,0:18:44.24,Default,Gonda,0000,0000,0000,,Sure, thanks.
+Dialogue: 0,0:18:46.06,0:18:48.57,sign_generic,text (orange bg),0000,0000,0000,,{\fs10\frz98.01\3c&H2D4CD0&\c&HF1FCF9&\move(206,227,196,227)}Overall Account Bankbook
+Dialogue: 0,0:18:46.06,0:18:48.57,sign_generic,text (white bg),0000,0000,0000,,{\bord0\fs14\frz98.62\c&H1C1E1F&\move(261,205,254,200)}Gonda Hiromi
+Dialogue: 0,0:18:53.25,0:18:57.37,italics,Gonda,0000,0000,0000,,Kaori sure was affectionate with her kid.
+Dialogue: 0,0:18:59.38,0:19:02.59,italics,Gonda,0000,0000,0000,,What look did I have on my face back then?
+Dialogue: 0,0:19:04.42,0:19:05.62,italics,Gonda,0000,0000,0000,,Kaori...
+Dialogue: 0,0:19:09.29,0:19:10.66,Default,Ichika,0000,0000,0000,,Gon-chan?
+Dialogue: 0,0:19:14.47,0:19:15.55,Default,Ichika,0000,0000,0000,,Gon-chan?
+Dialogue: 0,0:19:15.98,0:19:17.83,Default,Gonda,0000,0000,0000,,Y-Yes.
+Dialogue: 0,0:19:17.83,0:19:20.05,Default,Ichika,0000,0000,0000,,You look just like she described you.
+Dialogue: 0,0:19:20.96,0:19:24.31,Default,Ichika,0000,0000,0000,,I'm Ichika, a friend of Kaori's.
+Dialogue: 0,0:19:25.14,0:19:26.15,Default,Gonda,0000,0000,0000,,Her friend?
+Dialogue: 0,0:19:26.15,0:19:29.72,Default,Ichika,0000,0000,0000,,Right. She and I use the same day care.
+Dialogue: 0,0:19:29.72,0:19:32.94,Default,Ichika,0000,0000,0000,,And so, Kaori said she couldn't come today.
+Dialogue: 0,0:19:33.26,0:19:34.67,Default,Ichika,0000,0000,0000,,I'm sorry.
+Dialogue: 0,0:19:36.83,0:19:39.71,Default,Ichika,0000,0000,0000,,I have a message from her.
+Dialogue: 0,0:19:39.71,0:19:41.57,Default,Ichika,0000,0000,0000,,She said, "Don't worry about it."
+Dialogue: 0,0:19:44.95,0:19:47.93,Default,Ichika,0000,0000,0000,,She also said, "Thank you."
+Dialogue: 0,0:19:48.72,0:19:52.10,Default,Gonda,0000,0000,0000,,Does she not like me anymore?
+Dialogue: 0,0:19:52.10,0:19:52.84,Default,Ichika,0000,0000,0000,,Huh?
+Dialogue: 0,0:19:53.58,0:19:55.72,Default,Ichika,0000,0000,0000,,I'm not really sure.
+Dialogue: 0,0:19:55.72,0:19:58.59,Default,Ichika,0000,0000,0000,,Were the two of you dating?
+Dialogue: 0,0:19:58.89,0:20:02.79,Default,Gonda,0000,0000,0000,,No, it wasn't like that. Uh...
+Dialogue: 0,0:20:02.79,0:20:04.10,Default,Ichika,0000,0000,0000,,But listen, Gon-chan.
+Dialogue: 0,0:20:04.36,0:20:07.35,Default,Ichika,0000,0000,0000,,It's a big decision, letting \Nsomeone meet your kid.
+Dialogue: 0,0:20:07.86,0:20:11.06,Default,Ichika,0000,0000,0000,,I'd use my kid to scare away \Na guy who won't take a hint,
+Dialogue: 0,0:20:11.06,0:20:13.83,Default,Ichika,0000,0000,0000,,but Kaori's not that sort of person.
+Dialogue: 0,0:20:16.82,0:20:19.32,sign_generic,text (orange bg),0000,0000,0000,,{\fs10\frz98.01\3c&H2D4CD0&\c&HF1FCF9&\move(206,227,196,227)}Overall Account Bankbook
+Dialogue: 0,0:20:16.82,0:20:19.32,sign_generic,text (white bg),0000,0000,0000,,{\bord0\fs14\frz98.62\c&H1C1E1F&\move(261,205,254,200)}Gonda Hiromi
+Dialogue: 0,0:20:20.86,0:20:22.54,Default,Ichika,0000,0000,0000,,Sorry, Gon-chan.
+Dialogue: 0,0:20:24.55,0:20:27.08,Default,Ichika,0000,0000,0000,,I guess it's not my place to say.
+Dialogue: 0,0:20:35.72,0:20:40.81,Default,Gonda,0000,0000,0000,,Master, I'm going to stop talking \Nabout marriage and stuff.
+Dialogue: 0,0:20:41.76,0:20:44.33,Default,Gonda,0000,0000,0000,,When it comes to marriage, I was all talk.
+Dialogue: 0,0:20:44.86,0:20:47.35,Default,Gonda,0000,0000,0000,,I wasn't ready at all.
+Dialogue: 0,0:20:48.81,0:20:51.85,Default,Takuya,0000,0000,0000,,I doubt anyone can be ready for that stuff.
+Dialogue: 0,0:20:57.10,0:21:02.04,Default,Gonda,0000,0000,0000,,Kaori had faith in me, and I flinched.
+Dialogue: 0,0:21:02.04,0:21:04.04,Default,Gonda,0000,0000,0000,,I really regret it.
+Dialogue: 0,0:21:05.99,0:21:10.37,Default,Gonda,0000,0000,0000,,I went and hurt Kaori's feelings.
+Dialogue: 0,0:21:11.04,0:21:14.13,Default,Gonda,0000,0000,0000,,I'm the worst!
+Dialogue: 0,0:21:18.69,0:21:22.53,italics,Takuya,0000,0000,0000,,No, Gonda. You're amazing.
+Dialogue: 0,0:21:23.20,0:21:24.79,italics,Takuya,0000,0000,0000,,Truly amazing.
+Dialogue: 0,0:21:26.13,0:21:28.95,italics,Takuya,0000,0000,0000,,Have I ever taken Honjoji-san \Ninto consideration this much?
+Dialogue: 0,0:21:29.39,0:21:32.27,italics,Takuya,0000,0000,0000,,Enough to move me to tears?
+Dialogue: 0,0:21:51.50,0:21:52.92,sign_generic,text,0000,0000,0000,,{\bord0\fs15\c&HD1B735&\frz346\move(270,370,270,250)}Write a comment
+
+ 
